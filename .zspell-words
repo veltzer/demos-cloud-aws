@@ -4,7 +4,6 @@ cli
 cloudwatch
 config
 dns
-doesn
 dynamodb
 ec
 eks
@@ -31,3 +30,6 @@ vpc
 warmup
 wsl
 yaml
+github
+gmail
+veltzer
